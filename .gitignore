@@ -1,0 +1,22 @@
+# Build output
+bin/
+
+# Logs (tracer-proxy writes request/response + headers; may contain API keys/tokens)
+*.log
+trace.log
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.crt
+
+# macOS
+.DS_Store
+
+# Go
+coverage.out
+*.test
+/vendor/
