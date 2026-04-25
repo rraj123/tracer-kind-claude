@@ -8,6 +8,7 @@ REGISTRY_PORT="${REGISTRY_PORT:-5001}"
 
 echo "Setting up kind cluster '$CLUSTER_NAME' with local registry..."
 
+echo "Checking if registry is running..."
 # Create registry container if it doesn't exist
 if [ "$(docker inspect -f '{{.State.Running}}' "$REGISTRY_NAME" 2>/dev/null || true)" != 'true' ]; then
   echo "Creating local registry '$REGISTRY_NAME' on port $REGISTRY_PORT..."
