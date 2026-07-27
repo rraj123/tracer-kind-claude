@@ -6,6 +6,7 @@ CLUSTER_NAME="${CLUSTER_NAME:-mcp-demo}"
 REGISTRY_NAME="${REGISTRY_NAME:-kind-registry}"
 REGISTRY_PORT="${REGISTRY_PORT:-5001}"
 
+# Create kind cluster directory if it doesn't exist
 echo "Setting up kind cluster '$CLUSTER_NAME' with local registry..."
 
 echo "Checking if registry is running..."
